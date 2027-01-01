@@ -45,7 +45,8 @@ Both use the same [sprite folders](#sprite-folders).
 * Inside the zip, put one folder per look, the same as `assets/sprites`. They can sit a few folders down (a zip of `assets/sprites` works), and a zip of just one look's files is fine too. A folder counts when it has a `meta.json` or sprites with the usual file names.
 * To add more, import another zip. Its folders join the ones you already have. Where two zips have a folder with the same name, the newer one wins, and an imported folder also wins over a built-in one with the same name.
 * To clear them all, remove the import in the launcher.
-* A zip can be up to 64 MiB.
+* A zip can be up to 64 MiB. Each new zip is unpacked once, into the mod's own cache.
+* This needs a normal install. A portable install keeps the cache somewhere the game can't load pictures from, so there the import is skipped (the log says so) and folders go in `assets/sprites` as before.
 
 ### Make a sprite pack mod
 A sprite pack mod is a normal gen1recomp mod that hands its sprite folders to Crystal Lens. One mod can carry as many looks as you like. It needs Crystal Lens 3.0.0 or newer.
